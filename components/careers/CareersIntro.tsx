@@ -174,7 +174,7 @@ export default function CareersIntro({ onShowBenefits }: CareersIntroProps) {
           <li>Vendas e Comercial</li>
         </ul>
         <p className="mt-4 p-4 bg-blue-50 rounded-lg border border-blue-100 text-sm">
-          <strong>Como se candidatar:</strong> Verifique as posições abertas na seção "Vagas Disponíveis" abaixo ou envie seu currículo diretamente para <a href="mailto:contato@servcasa.top." className="text-[#0066CC] hover:underline">contato@servcasa.top.</a>.
+          <strong>Como se candidatar:</strong> Verifique as posições abertas na seção &quot;Vagas Disponíveis&quot; abaixo ou envie seu currículo diretamente para <a href="mailto:contato@servcasa.top." className="text-[#0066CC] hover:underline">contato@servcasa.top.</a>.
         </p>
       </CareersModal>
 
@@ -195,7 +195,7 @@ export default function CareersIntro({ onShowBenefits }: CareersIntroProps) {
           <li>Desenvolvedores Front-end</li>
         </ul>
         <p className="mt-4 p-4 bg-blue-50 rounded-lg border border-blue-100 text-sm">
-          <strong>Como se candidatar:</strong> Verifique as posições abertas na seção "Vagas Disponíveis" abaixo ou envie seu currículo diretamente para <a href="mailto:contato@servcasa.top." className="text-[#0066CC] hover:underline">contato@servcasa.top.</a>.
+          <strong>Como se candidatar:</strong> Verifique as posições abertas na seção &quot;Vagas Disponíveis&quot; abaixo ou envie seu currículo diretamente para <a href="mailto:contato@servcasa.top." className="text-[#0066CC] hover:underline">contato@servcasa.top.</a>.
         </p>
       </CareersModal>
     </section>
